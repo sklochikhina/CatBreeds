@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CatBreeds</string>
+    <string name="wikipedia">View on Wikipedia</string>
+    <string name="image_desc">Here is a cat image</string>
+</resources>
